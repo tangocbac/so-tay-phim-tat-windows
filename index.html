@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sổ tay phím tắt Windows</title>
+  <meta name="description" content="Tra cứu nhanh phím tắt Windows để soạn thảo, duyệt web và thao tác cửa sổ. Tìm được cả khi gõ không dấu.">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <main>
+    <header class="eyebrow">SỔ TAY / WINDOWS</header>
+    <h1>Phím tắt thường dùng</h1>
+    <p class="lead">Tra cứu theo thao tác hoặc tổ hợp phím. Gõ không dấu cũng tìm được, ví dụ “sao chep” hoặc “dong the”.</p>
+
+    <div class="controls">
+      <label class="visually-hidden" for="search">Tìm phím tắt</label>
+      <input id="search" type="search" placeholder="Thử “sao chép” hoặc Ctrl + C" autocomplete="off">
+      <label class="visually-hidden" for="topic">Nhóm thao tác</label>
+      <select id="topic">
+        <option value="">Tất cả nhóm</option>
+        <option>Soạn thảo</option>
+        <option>Duyệt web</option>
+        <option>Cửa sổ</option>
+      </select>
+      <button id="clear" type="button">Xóa lọc</button>
+    </div>
+
+    <p class="status" role="status" aria-live="polite"></p>
+
+    <ul id="shortcuts">
+      <li data-topic="Soạn thảo"><span>Sao chép</span><kbd>Ctrl + C</kbd></li>
+      <li data-topic="Soạn thảo"><span>Dán</span><kbd>Ctrl + V</kbd></li>
+      <li data-topic="Soạn thảo"><span>Cắt</span><kbd>Ctrl + X</kbd></li>
+      <li data-topic="Soạn thảo"><span>Hoàn tác</span><kbd>Ctrl + Z</kbd></li>
+      <li data-topic="Soạn thảo"><span>Chọn tất cả</span><kbd>Ctrl + A</kbd></li>
+      <li data-topic="Soạn thảo"><span>Lưu tài liệu</span><kbd>Ctrl + S</kbd></li>
+      <li data-topic="Duyệt web"><span>Mở thẻ mới</span><kbd>Ctrl + T</kbd></li>
+      <li data-topic="Duyệt web"><span>Đóng thẻ</span><kbd>Ctrl + W</kbd></li>
+      <li data-topic="Duyệt web"><span>Mở lại thẻ vừa đóng</span><kbd>Ctrl + Shift + T</kbd></li>
+      <li data-topic="Duyệt web"><span>Tải lại trang</span><kbd>Ctrl + R</kbd></li>
+      <li data-topic="Cửa sổ"><span>Chuyển ứng dụng</span><kbd>Alt + Tab</kbd></li>
+      <li data-topic="Cửa sổ"><span>Hiện màn hình nền</span><kbd>Win + D</kbd></li>
+      <li data-topic="Cửa sổ"><span>Khóa máy</span><kbd>Win + L</kbd></li>
+      <li data-topic="Cửa sổ"><span>Chụp một phần màn hình</span><kbd>Win + Shift + S</kbd></li>
+    </ul>
+
+    <p id="empty" class="empty" hidden>Không có kết quả. Hãy thử từ khóa khác hoặc bấm “Xóa lọc”.</p>
+
+    <footer>Trang thử nghiệm tạo bằng HTML, CSS và JavaScript tĩnh, xuất bản qua GitHub Pages.</footer>
+  </main>
+</body>
+</html>
